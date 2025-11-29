@@ -1,0 +1,2 @@
+valeria,12345,true
+alex,54321,false
